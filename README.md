@@ -38,7 +38,8 @@ docs/
 │  │  ├─ limites-envio-email-webmail.md
 │  │  └─ sistema-ponto-cadastro-digital.md
 │  ├─ contratos/
-│  │  └─ outsourcing-impressao-demanda.md
+│  │  ├─ outsourcing-impressao-demanda.md
+│  │  └─ fiscalizacao-contratos-fundacao-apoio.md
 │  ├─ acesso-remoto/
 │  │  └─ guacamole-solicitacao.md
 │  └─ licencas/
@@ -106,9 +107,10 @@ templates/
 - [Limites de envio de e-mail no webmail](docs/ifrn/sistemas/limites-envio-email-webmail.md)
 - [Sistema de ponto - Cadastro de digital](docs/ifrn/sistemas/sistema-ponto-cadastro-digital.md)
 
-### Contratos (1 artigo)
+### Contratos (2 artigos)
 
 - [Outsourcing de impressão - Planejamento de demanda](docs/ifrn/contratos/outsourcing-impressao-demanda.md)
+- [Fiscalização de contratos com fundação de apoio](docs/ifrn/contratos/fiscalizacao-contratos-fundacao-apoio.md)
 
 ### Acesso Remoto (1 artigo)
 
