@@ -50,7 +50,20 @@ flowchart LR
 1. Antecipação prevista no termo de referência dispensa o ateste prévio. **Não use o modelo padrão de recebimento provisório/definitivo** para viabilizar o repasse: ele declara execução que ainda não ocorreu.
 2. Se a área financeira exigir um documento, registre expressamente que ele serve só para o repasse e **não atesta execução do objeto**.
 
-### 3. Durante a execução
+### 3. Ao medir uma parcela que não bate com o cronograma
+
+Caso de origem: Contrato nº 238/2026 (FUNCERN, REAA 2026), NF 1809, dez/2026 (Despacho 4/2026 - CME/DEAD/DG/ZL/RE/IFRN).
+
+1. Compare cada nota fiscal com o **cronograma de desembolso** do Plano de Trabalho e da planilha de apoio. O pagamento segue o cronograma, não a entrega de serviços no período.
+2. Se os valores não coincidem com nenhum desembolso, **não presuma** a que desembolso a nota pertence: pergunte à gestão, com o critério dos valores e o documento que formaliza eventual alteração do cronograma. No caso, duas notas somavam R$ 397.850 contra R$ 487.850 previstos para 08/2026: R$ 90.000 sem explicação.
+3. Pergunte também como serão repassados os valores ainda não faturados até o total do contrato.
+4. Confira o período que a gestão manda registrar na medição: pode vir copiado da nota anterior.
+5. Compare o gasto do relatório financeiro da fundação com o valor já repassado.
+6. Procure a periodicidade da prestação de contas parcial. Se o contrato remete ao Plano e o Plano não a define, isso vira pergunta, não pendência da contratada.
+7. Não cobre andamento de meta ainda no prazo. Registre que a execução física **não foi verificada** e será acompanhada nos marcos de término.
+8. Se o documento pede esclarecimentos antes de concluir, use **Despacho**, não Relatório. O relatório é a manifestação conclusiva, depois das respostas. Numere os pedidos e ponha o destinatário em negrito.
+
+### 4. Durante a execução
 
 1. Monte uma tabela com as metas do Plano (produto, quantidade, mês de início e de término) e acompanhe por ela.
 2. Nos marcos de término de cada meta, peça evidência da entrega. Evidência verificável: endereço público, data de publicação, licença, quantidade, carga horária, recursos de acessibilidade, conforme o produto.
@@ -58,24 +71,24 @@ flowchart LR
 4. Acompanhe a execução financeira (relatório da fundação) junto com a física: gasto quase integral sem entrega comprovada é sinal de alerta.
 5. Peça que cada bolsista pago seja vinculado à meta e à função previstas na equipe do Plano, com carga horária (art. 11, § 2º, do Decreto nº 7.423/2010).
 
-### 4. Em pedido de prorrogação
+### 5. Em pedido de prorrogação
 
 1. Não se manifeste favoravelmente só com base na declaração de viabilidade da coordenação. Registre em que se baseou.
 2. Verifique a antecedência exigida pela norma interna (no IFRN, 60 dias antes do fim da vigência, art. 10, II, da Resolução nº 53/2021).
 3. Lembre que, em contrato por escopo, desistir da prorrogação **não equivale a concluir o objeto**.
 
-### 5. No encerramento
+### 6. No encerramento
 
 1. Concorde com a apresentação consolidada das evidências no relatório final só com condições: prazo fixado pela gestão nos autos, comparativo meta a meta, vínculo bolsista-meta e nenhum recebimento definitivo antes da análise.
 2. A análise física do relatório cabe ao fiscal; a financeira, à área financeira da instituição.
 
-### 6. Ao retificar uma manifestação anterior
+### 7. Ao retificar uma manifestação anterior
 
 1. Transcreva o trecho original e diga como ele passa a ser lido.
 2. Explique em que se baseou na época, sem autoacusação: diga o que o documento **não** atestou, em vez de reconhecer falhas.
 3. Use um único documento consolidado, que substitua versões não juntadas.
 
-### 7. Redação
+### 8. Redação
 
 1. Tom neutro e propositivo. Evite antecipar sanções, culpa, mora ou extinção: isso é da gestão e da Procuradoria, se for o caso.
 2. Abra com uma seção **Referências** numerada, com link direto para cada norma e documento.
@@ -83,12 +96,17 @@ flowchart LR
 4. Destaque em negrito só as conclusões ("não equivale à conclusão do objeto", "não me oponho").
 5. Não inclua dados pessoais de bolsistas.
 
-### 8. No SUAP
+### 9. No SUAP
 
 1. Para criar uma versão nova de despacho, use **Clonar documento** a partir do anterior: herda tipo, modelo, nível de acesso e setor.
 2. Depois de assinar, compartilhe com os setores destinatários (gerenciar compartilhamento): o SUAP converte o setor nos servidores dele.
 3. Quem tem o processo na caixa é quem junta o documento. Confira a juntada no processo; não basta o documento estar assinado.
 4. Peça para ser incluído como interessado no processo, para acompanhar os trâmites e os relatórios juntados.
+5. Com dois fiscais (titular e substituto), o primeiro assina (e define a numeração) e **solicita** a assinatura do outro. Texto na primeira pessoa do plural.
+6. Não escreva o bloco de assinatura no corpo: o SUAP acrescenta nome e função de cada assinatura. Confira a função ao assinar, porque o SUAP pode trazer a de um contrato anterior.
+7. Depois de todas as assinaturas, **Finalize** o documento. Sem isso, a juntada dá "sem permissão".
+8. Documento de outro setor (ex.: CME) não aparece em "Adicionar documento" do processo; a juntada funciona pela rota `/processo_eletronico/adicionar_documento/<id do processo>/<id do documento>/`.
+9. Os PDFs "digitalizados" juntados costumam ser PDFs digitais com texto: baixe e extraia com `pdftotext -layout -enc UTF-8`. Confira o conteúdo do arquivo baixado, não só o nome.
 
 ## Quando escalar
 
