@@ -106,7 +106,8 @@ Caso de origem: Contrato nº 238/2026 (FUNCERN, REAA 2026), NF 1809, dez/2026 (D
 6. Não escreva o bloco de assinatura no corpo: o SUAP acrescenta nome e função de cada assinatura. Confira a função ao assinar, porque o SUAP pode trazer a de um contrato anterior.
 7. Depois de todas as assinaturas, **Finalize** o documento. Sem isso, a juntada dá "sem permissão".
 8. Documento de outro setor (ex.: CME) não aparece em "Adicionar documento" do processo; a juntada funciona pela rota `/processo_eletronico/adicionar_documento/<id do processo>/<id do documento>/`.
-9. Os PDFs "digitalizados" juntados costumam ser PDFs digitais com texto: baixe e extraia com `pdftotext -layout -enc UTF-8`. Confira o conteúdo do arquivo baixado, não só o nome.
+9. Para ler os autos, baixe tudo de uma vez com a CLI `processo` (v0.4.1+): `processo baixar <número> --formato txt` grava os documentos de texto em texto puro, os digitalizados em PDF, em ordem cronológica, e um `indice.md`. Sem `--formato txt`, cada PDF de documento de texto cria uma tarefa "Imprimir Documento" na conta. Um documento só: `documento baixar <id>`.
+10. Os PDFs "digitalizados" juntados costumam ser PDFs digitais com texto: extraia com `pdftotext -layout -enc UTF-8`. Confira o conteúdo do arquivo baixado, não só o nome.
 
 ## Quando escalar
 
